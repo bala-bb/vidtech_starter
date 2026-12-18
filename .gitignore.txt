@@ -1,0 +1,40 @@
+
+# Build output directories
+Debug/
+Release/
+
+# STM32CubeIDE workspace files
+.metadata/
+.settings/
+
+# Eclipse project temporary files
+*.launch
+*.log
+
+# STM32CubeIDE indexer files
+*.sc
+*.sct
+*.su
+
+# Object and dependency files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# Debugger files
+*.elf.launch
+*.debug
+
+# Backup files
+*.bak
+*.tmp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
